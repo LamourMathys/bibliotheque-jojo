@@ -46,7 +46,7 @@ INSERT INTO livres (titre, slug, auteur, annee_parution, resume, image) VALUES
     'JJBA5'
     'Hirohiko Araki',
     1994,
-    'Le fils illégitime du vampire capable de boulverser le temps, lui meme capable d'alterer la causalité.',
+    'Le fils illégitime du vampire capable de boulverser le temps, lui meme capable dalterer la causalité.',
     'JJBA5.webp'
 ),
 (
@@ -54,7 +54,7 @@ INSERT INTO livres (titre, slug, auteur, annee_parution, resume, image) VALUES
     'JJBA6'
     'Hirohiko Araki',
     1998,
-    'la fille du principale adversaire du membre de la famille vampirique dont l'aventure tient sur un fil contre un potentiel reset.',
+    'la fille du principale adversaire du membre de la famille vampirique dont laventure tient sur un fil contre un potentiel reset.',
     'JJBA6.webp'
 )
 ON CONFLICT (slug) DO NOTHING;
