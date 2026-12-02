@@ -1,5 +1,5 @@
 CREATE TABLE IF NOT EXISTS livres (
-    id SERIAL PRIMARY KEY,
+    id BIGSERIAL PRIMARY KEY,
     titre TEXT NOT NULL,
     slug TEXT NOT NULL UNIQUE,
     auteur TEXT NOT NULL,
@@ -43,7 +43,7 @@ INSERT INTO livres (titre, slug, auteur, annee_parution, resume, image) VALUES
 ),
 (
     'Jojo Bizzare Adventure: Golden Wind',
-    'JJBA5'
+    'JJBA5',
     'Hirohiko Araki',
     1994,
     'Le fils illégitime du vampire capable de boulverser le temps, lui meme capable dalterer la causalité.',
@@ -51,7 +51,7 @@ INSERT INTO livres (titre, slug, auteur, annee_parution, resume, image) VALUES
 ),
 (
     'Jojo Bizzare Adventure: Stone Ocean',
-    'JJBA6'
+    'JJBA6',
     'Hirohiko Araki',
     1998,
     'la fille du principale adversaire du membre de la famille vampirique dont laventure tient sur un fil contre un potentiel reset.',

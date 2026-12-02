@@ -1,4 +1,4 @@
-package com.bibliotheque.bibliotheque;
+package com.bibliotheque;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
